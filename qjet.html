@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QJet</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Text:wght@300..700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header" id="site-header">
+        <div class="header-shell">
+            <a class="brand" href="#/" aria-label="QJet home" data-route="/">
+                <img class="brand-logo brand-logo-color" src="img/qjet-logo-color.svg" alt="QJet">
+                <img class="brand-logo brand-logo-mono" src="img/qjet-logo.png" alt="QJet">
+            </a>
+
+            <div class="header-content">
+                <div class="top-line">
+                    <a href="#/investor-relations" data-route="/investor-relations" data-i18n="investor">Investor Relations</a>
+                    <span class="contact-icon">•</span>
+                    <button class="top-action" type="button" data-call-alert="tollFree">
+                        <span data-i18n="tollFree">Toll Free Number</span> <strong data-contact="tollFree">800-3835</strong>
+                    </button>
+                    <span class="contact-icon">•</span>
+                    <button class="top-action" type="button" data-call-alert="phone">
+                        <span data-i18n="callCenter">Call Center</span> <strong data-contact="phone">40217777</strong>
+                    </button>
+                    <div class="language-switch" aria-label="Language switch">
+                        <button class="is-active" type="button" data-lang="en">EN</button>
+                        <button type="button" data-lang="ar">ع</button>
+                    </div>
+                </div>
+
+                <button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="nav-menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+
+                <nav class="main-nav" aria-label="Main navigation">
+                    <ul class="nav-links" id="nav-menu">
+                        <li class="dropdown parent-direct">
+                            <a href="#/about-us" class="dropdown-toggle" data-route="/about-us" data-i18n="about">About Us</a>
+                            <div class="dropdown-panel">
+                                <a class="dropdown-heading" href="#/about-us" data-route="/about-us" data-i18n="about">About Us</a>
+                                <a href="#/what-we-do" data-route="/what-we-do" data-i18n="whatWeDo">What We Do</a>
+                                <a href="#/who-we-are" data-route="/who-we-are" data-i18n="whoWeAre">Who We Are</a>
+                                <a href="#/our-strategy" data-route="/our-strategy" data-i18n="strategy">Our Strategy</a>
+                                <a href="#/our-customers" data-route="/our-customers" data-i18n="customers">Our Customers</a>
+                                <a href="#/vision-mission-values" data-route="/vision-mission-values" data-i18n="visionMission">QJET Vision, Mission & Values</a>
+                            </div>
+                        </li>
+                        <li class="dropdown">
+                            <a href="#/corporate-social-responsibility" class="dropdown-toggle" data-route="/corporate-social-responsibility" data-i18n="csr">Corporate Social Responsibility</a>
+                            <div class="dropdown-panel">
+                                <a class="dropdown-heading" href="#/corporate-social-responsibility" data-route="/corporate-social-responsibility" data-i18n="csr">Corporate Social Responsibility</a>
+                                <a href="#/employee-wellbeing-development" data-route="/employee-wellbeing-development" data-i18n="employee">Employee Wellbeing & Development</a>
+                                <a href="#/ethical-governance" data-route="/ethical-governance" data-i18n="governance">Ethical Governance & National Alignment</a>
+                                <a href="#/environmental-responsibility" data-route="/environmental-responsibility" data-i18n="environment">Environmental Responsibility</a>
+                            </div>
+                        </li>
+                        <li class="dropdown">
+                            <a href="#/services" class="dropdown-toggle" data-route="/services" data-i18n="productsServices">Products & Services</a>
+                            <div class="dropdown-panel two-col">
+                                <a class="dropdown-heading dropdown-heading-wide" href="#/services" data-route="/services" data-i18n="productsServices">Products & Services</a>
+                                <div>
+                                    <h3 data-i18n="products">Products</h3>
+                                    <a href="#/service-details/jeta1fuel" data-route="/service-details/jeta1fuel" data-i18n="jetA1">Jet A-1 Fuel</a>
+                                    <a href="#/service-details/gasoline" data-route="/service-details/gasoline" data-i18n="gasoline">Gasoline & Diesel</a>
+                                </div>
+                                <div>
+                                    <h3 data-i18n="services">Services</h3>
+                                    <a href="#/service-details/intoplane-refueling" data-route="/service-details/intoplane-refueling" data-i18n="intoplane">Into-Plane Refueling Services</a>
+                                    <a href="#/service-details/fuel-farm-storage" data-route="/service-details/fuel-farm-storage" data-i18n="fuelFarm">Fuel Farm Storage Facilities</a>
+                                    <a href="#/service-details/aviationcompliance" data-route="/service-details/aviationcompliance" data-i18n="aviationCompliance">Aviation Compliance</a>
+                                </div>
+                            </div>
+                        </li>
+                        <li class="dropdown">
+                            <a href="#/sustainablity" class="dropdown-toggle" data-route="/sustainability" data-i18n="sustainability">Sustainability</a>
+                            <div class="dropdown-panel">
+                                <a class="dropdown-heading" href="#/sustainablity" data-route="/sustainability" data-i18n="sustainability">Sustainability</a>
+                                <a href="#/environmental-management-system" data-route="/environmental-management-system" data-i18n="environmentalManagement">Environmental Management System</a>
+                                <a href="#/quality-management-system" data-route="/quality-management-system" data-i18n="qualityManagement">Quality Management System</a>
+                                <a href="#/security-management-system" data-route="/security-management-system" data-i18n="securityManagement">Security Management System</a>
+                                <a href="#/safety-management-system" data-route="/safety-management-system" data-i18n="safetyManagement">Safety Management System</a>
+                            </div>
+                        </li>
+                        <li class="dropdown">
+                            <a href="#/technical-data" class="dropdown-toggle" data-route="/technical-data" data-i18n="technical">Technical Data</a>
+                            <div class="dropdown-panel">
+                                <a class="dropdown-heading" href="#/technical-data" data-route="/technical-data" data-i18n="technical">Technical Data</a>
+                                <a href="#/product-quality-control" data-route="/product-quality-control" data-i18n="productQuality">Product Quality Control</a>
+                                <a href="#/maintenance" data-route="/maintenance" data-i18n="maintenance">Maintenance</a>
+                            </div>
+                        </li>
+                        <li class="dropdown">
+                            <a href="#/certification-memberships" class="dropdown-toggle" data-route="/certification-memberships" data-i18n="certification">Certification & Memberships</a>
+                            <div class="dropdown-panel">
+                                <a class="dropdown-heading" href="#/certification-memberships" data-route="/certification-memberships" data-i18n="certification">Certification & Memberships</a>
+                                <a href="#/iata-membership" data-route="/iata-membership" data-i18n="iata">IATA Membership</a>
+                                <a href="#/jig-membership" data-route="/jig-membership" data-i18n="jig">Joint Inspection Group (JIG) Membership</a>
+                                <a href="#/integrated-management-system" data-route="/integrated-management-system" data-i18n="integratedManagement">Integrated Management System</a>
+                            </div>
+                        </li>
+                        <li class="dropdown">
+                            <a href="#/media-center" class="dropdown-toggle" data-route="/media-center" data-i18n="media">Media Center</a>
+                            <div class="dropdown-panel">
+                                <a class="dropdown-heading" href="#/media-center" data-route="/media-center" data-i18n="media">Media Center</a>
+                                <a href="#/media-center/news-and-announcements" data-route="/media-center/news-and-announcements" data-i18n="news">News</a>
+                                <a href="#/media-center/events" data-route="/media-center/events">Events</a>
+                                <a href="#/media-center/media-gallery" data-route="/media-center/media-gallery">Media Gallery</a>
+                            </div>
+                        </li>
+                        <li class="dropdown">
+                            <a href="#/contact-us" class="dropdown-toggle" data-route="/contact-us" data-i18n="contact">Contact Us</a>
+                            <div class="dropdown-panel">
+                                <a class="dropdown-heading" href="#/contact-us" data-route="/contact-us" data-i18n="contact">Contact Us</a>
+                                <a href="#/faqs" data-route="/faqs" data-i18n="faqs">FAQs</a>
+                            </div>
+                        </li>
+                    </ul>
+                    <button class="search-btn" type="button" aria-label="Search" id="open-search"></button>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <div class="search-modal" id="search-modal" aria-hidden="true">
+        <div class="search-backdrop" data-close-search></div>
+        <section class="search-dialog" role="dialog" aria-modal="true" aria-labelledby="search-title">
+            <button class="search-close" type="button" aria-label="Close search" data-close-search>×</button>
+            <h2 id="search-title" data-i18n="searchTitle">Search QJET</h2>
+            <label for="site-search" data-i18n="searchLabel">What are you looking for?</label>
+            <input id="site-search" type="search" autocomplete="off" placeholder="Search">
+            <div class="search-results" id="search-results"></div>
+        </section>
+    </div>
+
+    <div class="page-loader" id="page-loader" aria-hidden="true">
+        <img src="img/qjet-logo-color.svg" alt="QJet loading">
+    </div>
+
+    <main id="app">
+        <section class="hero" aria-label="QJet hero">
+            <div class="slides">
+                <div class="slide is-active" aria-hidden="true" style="background-image: url('img/hero-qatar-jet-fuel-company.png');"></div>
+                <div class="slide" aria-hidden="true" style="background-image: url('img/hero-jet-a1-storage-facilities.png');"></div>
+                <div class="slide" aria-hidden="true" style="background-image: url('img/hero-aviation-compliance.png');"></div>
+                <div class="slide" aria-hidden="true" style="background-image: url('img/hero-aircraft-refueling-process.png');"></div>
+            </div>
+
+            <div class="hero-copy">
+                <h1 id="hero-title">Qatar Jet Fuel Company</h1>
+                <span class="hero-title-line"></span>
+                <a class="primary-button" href="#/service-details/intoplane-refueling" data-route="/service-details/intoplane-refueling" data-i18n="readMore">Read More</a>
+                <div class="hero-nav" aria-label="Slide navigation">
+                    <button class="slide-dot" type="button" data-slide="3">01</button>
+                    <button class="slide-dot" type="button" data-slide="1">02</button>
+                    <button class="slide-dot" type="button" data-slide="2">03</button>
+                    <span class="progress-track"><span class="progress-fill"></span></span>
+                    <button class="slide-dot is-active" type="button" data-slide="0">04</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="products-section" id="products">
+            <div class="content-shell">
+                <h2 data-i18n="productsHeading">Products and Services</h2>
+                <div class="service-tabs" role="tablist" aria-label="Products and services">
+                    <button class="service-tab is-active" type="button" data-tab="products-panel" role="tab" aria-selected="true">
+                        <span class="tab-icon fuel-icon"></span>
+                        <strong data-i18n="products">Products</strong>
+                    </button>
+                    <button class="service-tab" type="button" data-tab="services-panel" role="tab" aria-selected="false">
+                        <span class="tab-icon tools-icon"></span>
+                        <strong data-i18n="services">Services</strong>
+                    </button>
+                </div>
+
+                <div class="service-panel is-active" id="products-panel">
+                    <article class="service-card" data-card-route="/service-details/gasoline">
+                        <h3 data-i18n="gasoline">Gasoline & Diesel</h3>
+                        <img src="img/qjet3.png" alt="Gasoline and diesel facility">
+                        <p data-i18n="providedBy">Provided by: Qatar Jet Fuel Company (QJET)</p>
+                        <a class="card-readmore" href="#/service-details/gasoline" data-route="/service-details/gasoline" data-i18n="readMore">Read More</a>
+                    </article>
+                    <article class="service-card" data-card-route="/service-details/jeta1fuel">
+                        <h3 data-i18n="jetA1">Jet A-1 Fuel</h3>
+                        <img src="img/qjet2.png" alt="Jet A-1 storage facility">
+                        <p data-i18n="suppliedBy">Supplied by: Qatar Jet Fuel Company (QJET)</p>
+                        <a class="card-readmore" href="#/service-details/jeta1fuel" data-route="/service-details/jeta1fuel" data-i18n="readMore">Read More</a>
+                    </article>
+                </div>
+
+                <div class="service-panel" id="services-panel">
+                    <article class="service-card" data-card-route="/service-details/intoplane-refueling">
+                        <h3 data-i18n="intoplane">Into-Plane Refueling Services</h3>
+                        <img src="img/qjet1.png" alt="Aircraft refueling service">
+                        <p data-i18n="serviceCardIntoplane">Safe aircraft refueling operations for commercial, cargo, private, and emergency flights.</p>
+                        <a class="card-readmore" href="#/service-details/intoplane-refueling" data-route="/service-details/intoplane-refueling" data-i18n="readMore">Read More</a>
+                    </article>
+                    <article class="service-card" data-card-route="/service-details/fuel-farm-storage">
+                        <h3 data-i18n="fuelFarm">Fuel Farm Storage Facilities</h3>
+                        <img src="img/qjet2.png" alt="Fuel storage facility">
+                        <p data-i18n="serviceCardFuelFarm">Storage and handling facilities built for dependable aviation fuel operations.</p>
+                        <a class="card-readmore" href="#/service-details/fuel-farm-storage" data-route="/service-details/fuel-farm-storage" data-i18n="readMore">Read More</a>
+                    </article>
+                    <article class="service-card" data-card-route="/service-details/aviationcompliance">
+                        <h3 data-i18n="aviationCompliance">Aviation Compliance</h3>
+                        <img src="img/qjet-live-aviation-compliance.jpg" alt="Aviation compliance">
+                        <p>Quality control and compliance with IATA, JIG, ICAO, QCAA, and global fuel handling standards.</p>
+                        <a class="card-readmore" href="#/service-details/aviationcompliance" data-route="/service-details/aviationcompliance" data-i18n="readMore">Read More</a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="about-section">
+            <div class="content-shell">
+                <div class="about-intro">
+                    <h2 data-i18n="aboutIntroTitle">About Us</h2>
+                    <p data-i18n="aboutIntroText">Qatar Jet Fuel Company (QJET) is the leading provider of the Aviation Fuel at Qatar Airports</p>
+                </div>
+                <ul class="value-row">
+                    <li>
+                        <span class="value-icon blue"><span class="chart-mark"></span></span>
+                        <h3 data-i18n="visionTitle">Our Vision</h3>
+                        <p data-i18n="visionText">To become the leading aviation fuel services company in the region, recognized for safety, reliability, and operational excellence.</p>
+                    </li>
+                    <li class="value-line" aria-hidden="true"></li>
+                    <li>
+                        <span class="value-icon red"><span class="chart-mark"></span></span>
+                        <h3 data-i18n="missionTitle">Our Mission</h3>
+                        <p data-i18n="missionText">To power Qatar's aviation ecosystem by delivering safe, efficient, and sustainable JET-A1 fueling services.</p>
+                    </li>
+                    <li class="value-line" aria-hidden="true"></li>
+                    <li>
+                        <span class="value-icon navy"><span class="chart-mark"></span></span>
+                        <h3 data-i18n="valuesTitle">Our Values</h3>
+                        <p data-i18n="valuesText">QJET values integrity, safety, excellence, and sustainability in every drop of fuel we deliver.</p>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="news-section">
+            <div class="content-shell">
+                <div class="section-heading-row">
+                    <h2 data-i18n="newsTitle">Press Release & News</h2>
+                    <a href="#/media-center" data-route="/media-center" data-i18n="viewAllNews">View all News</a>
+                </div>
+                <div class="news-grid">
+                    <article class="news-card">
+                        <div class="news-date"><strong>23</strong><span>Apr</span></div>
+                        <div>
+                            <h3 data-i18n="newsOneTitle">QJET Joins JIG (JITS) Inspection Program</h3>
+                            <p data-i18n="newsOneText">QJET Joins JIG (JITS) Inspection Program to Strengthen Global Standards in Aviation Fueling</p>
+                            <a href="#/media-center" data-route="/media-center" data-i18n="readMore">Read More</a>
+                        </div>
+                    </article>
+                    <article class="news-card">
+                        <div class="news-date"><strong>01</strong><span>Aug</span></div>
+                        <div>
+                            <h3 data-i18n="newsTwoTitle">QJET Launches Service Level 2 Refueling Operations for Qatar Airways at HIA</h3>
+                            <p data-i18n="newsTwoText">Effective August 2025, QJET commenced Service Level 2 (SL2) refueling operations for Qatar Airways, enhancing operational efficiency.</p>
+                            <a href="#/media-center" data-route="/media-center" data-i18n="readMore">Read More</a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="faq-section">
+            <div class="content-shell">
+                <h2 data-i18n="faqs">FAQs</h2>
+                <div class="faq-grid">
+                    <article class="faq-item is-open">
+                        <button type="button">What is Jet A-1 fuel?</button>
+                        <div class="faq-answer">
+                            <p>Jet A-1 is a kerosene-based aviation fuel used in turbine-powered aircraft and handled under strict quality control standards.</p>
+                        </div>
+                    </article>
+                    <article class="faq-item">
+                        <button type="button">How is Jet A-1 delivered to aircraft?</button>
+                        <div class="faq-answer">
+                            <p>Jet A-1 is delivered through hydrant systems and mobile fuel bowsers depending on the aircraft stand and operation.</p>
+                        </div>
+                    </article>
+                    <article class="faq-item">
+                        <button type="button">Which types of aircraft do you refuel?</button>
+                        <div class="faq-answer">
+                            <p>QJET supports commercial airliners, cargo aircraft, private jets, VIP aircraft, charter flights, and emergency medical flights.</p>
+                        </div>
+                    </article>
+                    <article class="faq-item">
+                        <button type="button">How do you ensure fuel quality?</button>
+                        <div class="faq-answer">
+                            <p>Fuel is checked through sampling, filtration, visual analysis, calibrated meters, and compliance-driven operating procedures.</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer" id="contact">
+        <div class="content-shell footer-shell">
+            <div class="footer-logo">
+                <img class="footer-brand-logo" src="img/qjet-logo.png" alt="QJet">
+                <p>Copyright &copy; QJET<br><span data-i18n="footerRights">All rights reserved</span></p>
+            </div>
+            <div class="footer-connect" aria-label="QJET app and social links">
+                <div class="footer-apps">
+                    <a href="https://play.google.com/store/apps/details?id=com.woqod.app" target="_blank" rel="noopener" aria-label="Get the WOQOD app on Google Play">
+                        <img src="img/google-play.png" alt="Google Play">
+                    </a>
+                    <a href="https://apps.apple.com/jo/app/woqod/id1403430375" target="_blank" rel="noopener" aria-label="Download the WOQOD app on the App Store">
+                        <img src="img/app-store.png" alt="App Store">
+                    </a>
+                </div>
+                <div class="footer-social" aria-label="Social links">
+                    <a href="https://www.facebook.com/qatarfuelwoqod/" target="_blank" rel="noopener" aria-label="QJET on Facebook"><img src="img/social-facebook.png" alt=""></a>
+                    <a href="https://twitter.com/woqod?lang=en" target="_blank" rel="noopener" aria-label="QJET on X"><img src="img/social-x.png" alt=""></a>
+                    <a href="https://www.linkedin.com/company/qatar-fuel/" target="_blank" rel="noopener" aria-label="QJET on LinkedIn"><img src="img/social-linkedin.png" alt=""></a>
+                    <a href="https://www.instagram.com/qatarfuelwoqod/" target="_blank" rel="noopener" aria-label="QJET on Instagram"><img src="img/social-instagram.png" alt=""></a>
+                </div>
+                <div class="footer-certifications" aria-label="QJET certification memberships">
+                    <a href="#/iata-membership" data-route="/iata-membership" aria-label="IATA Membership">
+                        <img src="img/iata-logo.png" alt="IATA Strategic Partner">
+                    </a>
+                    <a href="#/jig-membership" data-route="/jig-membership" aria-label="JIG Membership">
+                        <img src="img/jig-member-2026.png" alt="JIG Member 2026">
+                    </a>
+                </div>
+            </div>
+            <nav class="footer-menu" aria-label="Footer navigation">
+                <div class="footer-group">
+                    <a class="footer-heading" href="#/about-us" data-route="/about-us" data-i18n="about">About Us</a>
+                    <a href="#/corporate-social-responsibility" data-route="/corporate-social-responsibility" data-i18n="csr">Corporate Social Responsibility</a>
+                    <a href="#/careers" data-route="/careers" data-i18n="careers">Careers</a>
+                    <a href="#/our-customers" data-route="/our-customers" data-i18n="customers">Customers</a>
+                </div>
+                <div class="footer-group">
+                    <a class="footer-heading" href="#/technical-data" data-route="/technical-data" data-i18n="technical">Technical Data</a>
+                    <a href="#/maintenance" data-route="/maintenance" data-i18n="maintenance">Maintenance</a>
+                    <a href="#/product-quality-control" data-route="/product-quality-control" data-i18n="productQuality">Product Quality Control</a>
+                </div>
+                <div class="footer-group">
+                    <a class="footer-heading" href="#/media-center" data-route="/media-center" data-i18n="media">Media center</a>
+                    <a href="#/media-center" data-route="/media-center" data-i18n="news">News</a>
+                </div>
+                <div class="footer-group">
+                    <a class="footer-heading" href="#/services" data-route="/services" data-i18n="productsServices">Products & services</a>
+                    <a href="#/service-details/gasoline" data-route="/service-details/gasoline" data-i18n="gasolineFueling">Gasoline Fueling</a>
+                    <a href="#/service-details/jeta1fuel" data-route="/service-details/jeta1fuel" data-i18n="jetA1Short">Jet A1</a>
+                    <a href="#/service-details/intoplane-refueling" data-route="/service-details/intoplane-refueling" data-i18n="intoplane">Into-Plane Refueling</a>
+                </div>
+                <div class="footer-group">
+                    <a class="footer-heading" href="#/contact-us" data-route="/contact-us" data-i18n="contact">Contact Us</a>
+                    <a href="#/faqs" data-route="/faqs" data-i18n="faqs">FAQs</a>
+                </div>
+            </nav>
+        </div>
+        <div class="footer-bottom">
+            <div class="content-shell">
+                <p data-i18n="footerCopyright">Copyright &copy; 2026, QJET All rights reserved</p>
+                <div>
+                    <a href="#/" data-route="/" data-i18n="home">Home</a>
+                    <a href="#/privacy-policy" data-route="/privacy-policy" data-i18n="privacy">Privacy Policy</a>
+                    <a href="#/whistle-blowing" data-route="/whistle-blowing" data-i18n="whistle">Whistle Blowing</a>
+                    <a href="#/terms-conditions" data-route="/terms-conditions" data-i18n="terms">Terms & Conditions</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
